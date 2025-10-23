@@ -1,1 +1,4 @@
 .env
+clients.ts
+types.cs
+config.toml
